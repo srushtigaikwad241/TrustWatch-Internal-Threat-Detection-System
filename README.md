@@ -138,15 +138,18 @@ The system should not be considered a production-grade security solution without
 
 Through this project, I am developing practical experience with Python, Flask, MySQL, web development, database integration, and cybersecurity concepts.
 
-## Author
+## Project Team
 
-**Srushti Gaikwad**
-**Anuja Hangarge**
-
-Diploma in Computer Engineering – Third Year  
-Government Polytechnic Pune
-
+**1. Srushti Gaikwad** – Project Developer  
 GitHub: [@srushtigaikwad241](https://github.com/srushtigaikwad241)
+
+**2. Anuja Hangarge** – Project Developer  
+GitHub: [@anujahangarge248-byte](https://github.com/anujahangarge248-byte)
+
+**Course:** Diploma in Computer Engineering – Third Year
+
+**Institute:** Government Polytechnic Pune
+
 
 ---
 
